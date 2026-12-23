@@ -1,0 +1,21 @@
+{
+    "preprocess": {
+        "seed": 42,
+        "canvas": [10.0, 10.0],
+        "fr_iterations": 1500
+    },
+    "postprocess": {
+        "delta": 0.25,
+        "iterations": 200,
+        "stepsize": 0.005,
+        "epsilon_ratio": 0.01
+    },
+    "batch": {
+        "dataset": "north",
+        "dataset_paths": {
+            "rome": "Dataset/rome_gml/data",
+            "north": "Dataset/north_gml/data"
+        },
+        "output_file_path": "./result/north_test.csv"
+    }
+}
